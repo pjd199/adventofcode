@@ -44,8 +44,6 @@ def solve() -> None:
     puzzle = Puzzle(5, 2026)
     data = puzzle.input
 
-    # data = "[9] [*9] [/2] [1->9] [oct] [bksp]"
-
     buttons = data.split()
 
     # solve part one
